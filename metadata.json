@@ -1,0 +1,6 @@
+{
+  "name": "Life Journey & Photo Album",
+  "description": "A luxury, cinematic personal photo album, interactive world map, memory timeline, and travel diary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
